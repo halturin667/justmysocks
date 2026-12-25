@@ -119,7 +119,7 @@ Freedom 服务器按当前倍率折算流量消耗，路由成本更低，官方
 
 ## 退款、反馈与免责声明
 
-**试用不满意可以退款：** 购买后如体验不符合预期，可按官方条件申请，详见 [Just My Socks 怎么退款（退款条件）](https://github.com/killgcd/justmysocks/blob/master/jmstk.md)。
+**试用不满意可以退款：** 购买后如体验不符合预期，可按官方条件申请，详见 [Just My Socks 怎么退款（退款条件）](https://justmyscokshelp.com/category/refund-guide.html)。
 
 **交流反馈：** 使用中遇到任何问题，欢迎在 [Issues](https://github.com/killgcd/justmysocks/issues) 里一起讨论。
 
